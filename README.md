@@ -6,13 +6,14 @@
 
 Thirteen years reading incomplete Earth data. Three Central Malay Basin discoveries. A set of AI systems built on one rule: **know what is observed, name what is unknown, never let confidence outrun evidence.**
 
-| Measured now | Value |
-|---|---|
-| Governance floors instrumented | **12 of 13** — F6 has no instrument, so the system reports `degraded` rather than claim a pass it cannot prove |
-| Measured floor failures | **0** |
-| Federation organs probed / down | **15 / 0** |
+## arifOS Federation
 
-These are not marketing lines. They are the current output of [`arifos.arif-fazil.com`](https://arif-fazil.com/arifos/) and the federation probe, and the first one is a refusal to overclaim.
+| What you need | Where to start |
+|---|---|
+| Inspect dated measurements, floor coverage and evidence | [Observatory](https://arif-fazil.com/arifos/) |
+| See which decisions require Arif | [AAA Attention Cockpit](https://aaa.arif-fazil.com/) |
+| Connect an agent and discover its available tools | [arifOS MCP Gateway](https://mcp.arif-fazil.com/) |
+| Understand the architecture and past decisions | [Federation Wiki](https://wiki.arif-fazil.com/) |
 
 ---
 
@@ -32,7 +33,7 @@ Seismic is incomplete. Wells are sparse. Models contradict each other. Real capi
 
 Modern AI fails the same way at larger scale: missing evidence gets replaced with fluent confidence. On paper, in a basin, and in code, the same rule applies — **separate what is observed from what is inferred, and never let a system declare certainty it cannot instrument.**
 
-In arifOS that rule is not a slogan. Twelve of thirteen floors have instruments. The thirteenth does not, so the kernel reports `degraded` and holds. A system that refuses to pass is more useful than one that always does.
+The Observatory publishes the observation time and evidence behind each floor assessment. A floor with insufficient evidence stays unmeasured.
 
 ---
 
