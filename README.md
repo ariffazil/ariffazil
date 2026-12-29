@@ -74,7 +74,7 @@ Measures organs against baseline and reports drift.
 **CHRON** — Time
 Tracks predictions and holds them until reality answers.
 **Refuses:** to score what it cannot verify — it marks the prediction `UNVERIFIABLE` instead of guessing.
-[repo](https://github.com/ariffazil/CHRON)
+[live](https://chron.arif-fazil.com) *(source private)*
 
 ---
 
@@ -137,7 +137,7 @@ This profile is the public identity of **ARIF FAZIL** — exploration geoscienti
 | Governed execution engine | [A-FORGE](https://github.com/ariffazil/A-FORGE) | public |
 | Earth & subsurface intelligence | [GEOX](https://github.com/ariffazil/GEOX) | public |
 | Independent drift witness | [FRAME](https://github.com/ariffazil/FRAME) | public |
-| Temporal consequence tracker | [CHRON](https://github.com/ariffazil/CHRON) | public |
+| Temporal consequence tracker | [CHRON](https://chron.arif-fazil.com) | private |
 | Metabolism — flow quotient & receipts | [arifFLOW](https://github.com/ariffazil/arifFLOW) | public |
 | Public world model | [arif-fazil.com](https://github.com/ariffazil/arif-fazil.com) | public |
 | A2A gateway & attention plane | [AAA](https://github.com/ariffazil/AAA) | private |
